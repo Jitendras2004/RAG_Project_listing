@@ -88,3 +88,11 @@ Read the files in this order:
 6. `app.py`
 
 The important RAG idea is that Gemini only receives the chunks returned by retrieval, not the entire PDF.
+
+## Interview Documentation
+
+For a complete explanation of the project, architecture, techniques, and interview Q&A, read:
+
+```text
+PROJECT_DOCUMENTATION_AND_INTERVIEW_GUIDE.md
+```
